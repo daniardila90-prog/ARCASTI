@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(extract-text \"/Users/mariaardilad/Downloads/Plantilla_Concurso_Hotel.pptx\")",
+      "Bash(find \"/Users/mariaardilad/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin\" -iname \"*extract-text*\" 2>/dev/null)"
+    ]
+  }
+}
